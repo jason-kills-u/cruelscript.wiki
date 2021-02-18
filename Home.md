@@ -12,7 +12,7 @@ The '.' symbol is used to print out the ascii value that you just increased and/
 
 Navigate through where your cruelscript folder is using your terminal.
 
-Run cruelscript sample/sample.crs in your terminal to run a sample file.
+Run "cruelscript sample/sample.crs" in your terminal to run a sample file.
 
 The output should be AB. It is because inside the file is ".+.". Let's break it down into smaller parts..
 The first character is '.'. Because the default ascii value in CruelScript is 65, it will print out 'A' which has 65 as it's ascii value. Then there is a '+', it increases the ascii value by one, so the ascii value is now 66. And then finally there is a '.' it simply prints out the character representation of the ascii value of 66 which is 'B'.
