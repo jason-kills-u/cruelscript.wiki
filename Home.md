@@ -10,6 +10,8 @@ The '.' symbol is used to print out the ascii value that you just increased and/
 
 # EXAMPLE
 
+Download the archive or clone it into your directory.
+
 Navigate through where your cruelscript folder is using your terminal.
 
 Run "cruelscript sample/sample.crs" in your terminal to run a sample file.
