@@ -20,3 +20,5 @@ The first character is '.'. Because the default ascii value in CruelScript is 65
 Then run "cruelscript" with no parameters in your terminal and you should see an interactive program.
 
 Try to type ".." and it's output should be "AA", why and how is left as an exercise for the reader...
+
+And finally try to make a program to print out "Hello World" in CruelScript.
