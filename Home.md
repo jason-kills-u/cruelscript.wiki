@@ -1,6 +1,6 @@
-Welcome to the cruelscript wiki!
+### Welcome to the cruelscript wiki!
 
-#GUIDE FOR CRUELSCRIPT
+# GUIDE FOR CRUELSCRIPT
 
 CruelScript is an esoteric programming language. It is well? Cruel, it uses only three symbols: '+', '-' and '.'. It is designed to be a recreational programming language...
 
@@ -8,7 +8,7 @@ The programming language is using the ascii value of characters. It's default va
 
 The '.' symbol is used to print out the ascii value that you just increased and/or decreased.
 
-#EXAMPLE
+# EXAMPLE
 
 Run cruelscript sample/sample.crs in your terminal to run a sample file.
 
